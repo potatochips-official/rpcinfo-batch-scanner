@@ -1,4 +1,25 @@
 #!/bin/bash
+#
+# rpcinfo-batch-scanner.sh
+#
+# Description:
+#   Reads a list of targets (IPs or domain names) from a file and checks
+#   RPC / portmapper (port 111, TCP and UDP) on each one using Nmap's
+#   "rpcinfo" script. All results are saved in result.txt.
+#
+# Usage:
+#   sudo ./rpcinfo-batch-scanner.sh <targets-file>
+#
+# Input file format:
+#   One IP address or domain name per line (no http:// or https://).
+#
+# Requirements:
+#   bash, nmap, root access
+#
+# WARNING:
+#   Use this script only on systems you own or have written permission
+#   to test. Unauthorized scanning may be illegal.
+#
 #Checking arguments
 if [ -z "$1" ]
 then

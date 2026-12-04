@@ -37,6 +37,7 @@ chmod +x rpcinfo-batch-scanner.sh
 scanme.nmap.org
 192.0.2.10
 ```
+Or copy the example file: `cp examples/targets.example.txt targets.txt`
  
 **4. Run it**
  
